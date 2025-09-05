@@ -1,0 +1,55 @@
+/* src/components/Sidebar.css */
+
+.sidebar {
+  width: 240px;
+  height: 100vh;
+  background-color: #111827; /* Very Dark Blue/Gray */
+  color: #f9fafb;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  top: 0;
+  left: 0;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+
+.sidebar-header {
+  padding: 1.5rem;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-align: center;
+  border-bottom: 1px solid #374151; /* Dark Gray */
+}
+
+.sidebar-header h3 {
+  margin: 0;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  padding-top: 1rem;
+}
+
+.sidebar-link {
+  display: block;
+  padding: 0.8rem 1.5rem;
+  color: #d1d5db; /* Gray */
+  text-decoration: none;
+  font-size: 1rem;
+  border-left: 4px solid transparent;
+  transition: background-color 0.2s, color 0.2s, border-left-color 0.2s;
+}
+
+.sidebar-link:hover {
+  background-color: #374151; /* Dark Gray */
+  color: #ffffff;
+}
+
+/* NavLink adds the .active class automatically */
+.sidebar-link.active {
+  background-color: #1d4ed8; /* Blue */
+  color: #ffffff;
+  border-left-color: #60a5fa; /* Light Blue */
+  font-weight: 500;
+}

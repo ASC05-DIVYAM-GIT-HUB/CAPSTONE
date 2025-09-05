@@ -1,0 +1,28 @@
+/* src/pages/Home.css */
+
+.home-card {
+  background-color: #ffffff;
+  padding: 2rem 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  max-width: 800px;
+}
+
+.home-heading {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #111827;
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.home-paragraph {
+  font-size: 1.1rem;
+  color: #4b5563;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.home-paragraph:last-child {
+  margin-bottom: 0;
+}

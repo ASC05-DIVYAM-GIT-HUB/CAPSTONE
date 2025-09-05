@@ -1,0 +1,50 @@
+/* src/components/AppLayout.css */
+
+.app-layout {
+  display: flex;
+  background-color: #f0f2f5; /* Light gray background for the whole app */
+}
+
+.main-content {
+  flex-grow: 1;
+  margin-left: 240px; /* Same as sidebar width */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.welcome-message {
+  font-size: 1.1rem;
+  color: #374151;
+}
+
+.logout-button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #ef4444; /* Red */
+  color: white;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.logout-button:hover {
+  background-color: #dc2626; /* Darker Red */
+}
+
+.page-content {
+  padding: 2rem;
+  flex-grow: 1;
+}

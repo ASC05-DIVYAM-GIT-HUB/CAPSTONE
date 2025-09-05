@@ -1,0 +1,510 @@
+{
+	"info": {
+		"_postman_id": "f1eea949-d5bf-41c4-8cf0-9f560117d1a5",
+		"name": "SES",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47487063",
+		"_collection_link": "https://divyamsingh2132-2377876.postman.co/workspace/Divyam-Singh's-Workspace~3be6ba50-a110-4981-884c-50a31a270221/collection/47487063-f1eea949-d5bf-41c4-8cf0-9f560117d1a5?action=share&source=collection_link&creator=47487063"
+	},
+	"item": [
+		{
+			"name": "1.SES_LOGIN",
+			"item": [
+				{
+					"name": "Login",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"username\":\"test\",\r\n    \"password\": \"test\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:2132/auth/login",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "2132",
+							"path": [
+								"auth",
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Register",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "2.SES_TEAM",
+			"item": [
+				{
+					"name": "Get All",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"FIFA World Cup 2026\",\r\n  \"location\": \"USA, Canada, Mexico\",\r\n  \"startDate\": \"2026-06-08\",\r\n  \"endDate\": \"2026-07-08\",\r\n  \"status\": \"ACTIVE\"\r\n}\r\n\r\n"
+						},
+						"url": {
+							"raw": "http://localhost:1002/teams",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "1002",
+							"path": [
+								"teams"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"FIFA World Cup 2026\",\r\n  \"location\": \"USA, Canada, Mexico\",\r\n  \"startDate\": \"2026-06-08\",\r\n  \"endDate\": \"2026-07-08\",\r\n  \"status\": \"ACTIVE\"\r\n}\r\n\r\n"
+						},
+						"url": {
+							"raw": "http://localhost:1002/teams/T0002",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "1002",
+							"path": [
+								"teams",
+								"T0002"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"Argentina\",\r\n  \"country\": \"Argentina\",\r\n  \"coach\": \"Lionel Scaloni\",\r\n  \"status\": \"ACTIVE\"\r\n}\r\n\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:1002/teams",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "1002",
+							"path": [
+								"teams"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "3.SES_PLAYERS",
+			"item": [
+				{
+					"name": "Add",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\":\"Harsh\",\r\n    \"age\":23,\r\n    \"teamId\":\"T0001\",\r\n    \"position\":\"Forward\",\r\n    \"status\":\"ACTIVE\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:2132/players",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "2132",
+							"path": [
+								"players"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get by Id",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\":\"Harsh\",\r\n    \"age\":23,\r\n    \"teamId\":\"T0001\",\r\n    \"position\":\"Forward\",\r\n    \"status\":\"ACTIVE\"\r\n}"
+						},
+						"url": {
+							"raw": "http://localhost:2132/players/P0020",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "2132",
+							"path": [
+								"players",
+								"P0020"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get All",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "http://localhost:2132/players",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "2132",
+							"path": [
+								"players"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\":\"Harsh\",\r\n    \"age\":23,\r\n    \"teamId\":\"T0001\",\r\n    \"position\":\"Forward\",\r\n    \"status\":\"ACTIVE\"\r\n}"
+						},
+						"url": {
+							"raw": "http://localhost:2132/players/P0001",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "2132",
+							"path": [
+								"players",
+								"P0001"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "4.SES_MATCHES",
+			"item": [
+				{
+					"name": "Get All",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"tournamentId\": \"TO001\",\r\n  \"homeTeamId\": \"T0001\",\r\n  \"awayTeamId\": \"T0002\",\r\n  \"matchDate\": \"2026-01-20T21:00:00\",\r\n  \"venue\": \"Al Bayt Stadium, Qatar\",\r\n  \"status\": \"SCHEDULED\"\r\n}\r\n\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:1005/matches",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "1005",
+							"path": [
+								"matches"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add Match",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"homeTeamId\": \"T0001\",\r\n    \"awayTeamId\": \"T0002\",\r\n    \"tournamentId\": \"TO002\",\r\n    \"matchDate\": \"2026-03-20T21:00:00\",\r\n    \"venue\": \"Al Bayt Stadium, delhi\",\r\n    \"status\": \"ACTIVE\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:1005/matches",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "1005",
+							"path": [
+								"matches"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"tournamentId\": \"TO001\",\r\n  \"homeTeamId\": \"T0001\",\r\n  \"awayTeamId\": \"T0002\",\r\n  \"matchDate\": \"2026-01-20T21:00:00\",\r\n  \"venue\": \"Al Bayt Stadium, Qatar\",\r\n  \"status\": \"SCHEDULED\"\r\n}\r\n\r\n"
+						},
+						"url": {
+							"raw": "http://localhost:1005/matches/M0002",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "1005",
+							"path": [
+								"matches",
+								"M0002"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get By Id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:2132/matches/M0001",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "2132",
+							"path": [
+								"matches",
+								"M0001"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "5.SES_TOURNAMENTS",
+			"item": [
+				{
+					"name": "Add",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"FIFA World Cup 2026\",\r\n  \"location\": \"USA, Canada, Mexico\",\r\n  \"startDate\": \"2026-06-08\",\r\n  \"endDate\": \"2026-07-08\",\r\n  \"status\": \"ACTIVE\"\r\n}\r\n\r\n"
+						},
+						"url": {
+							"raw": "http://localhost:1004/tournaments",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "1004",
+							"path": [
+								"tournaments"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get by ID",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"FIFA World Cup 2026\",\r\n  \"location\": \"USA, Canada, Mexico\",\r\n  \"startDate\": \"2026-06-08\",\r\n  \"endDate\": \"2026-07-08\",\r\n  \"status\": \"ACTIVE\"\r\n}\r\n\r\n"
+						},
+						"url": {
+							"raw": "http://localhost:1004/tournaments/TN0001",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "1004",
+							"path": [
+								"tournaments",
+								"TN0001"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get All",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "Update",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "Delete",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"FIFA World Cup 2026\",\r\n  \"location\": \"USA, Canada, Mexico\",\r\n  \"startDate\": \"2026-06-08\",\r\n  \"endDate\": \"2026-07-08\",\r\n  \"status\": \"ACTIVE\"\r\n}\r\n\r\n"
+						},
+						"url": {
+							"raw": "http://localhost:1004/tournaments/TN0002",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "1004",
+							"path": [
+								"tournaments",
+								"TN0002"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "6.SES_TICKETS",
+			"item": [
+				{
+					"name": "Add",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "Get All",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "Delete",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:1006/tickets/C5375",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "1006",
+							"path": [
+								"tickets",
+								"C5375"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get By Id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:1006/tickets/C4341",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "1006",
+							"path": [
+								"tickets",
+								"C4341"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
